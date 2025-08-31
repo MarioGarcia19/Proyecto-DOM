@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Surf Shop</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Surf Shop</h1>
+      <p>Tu tienda online de material de surf 🏄‍♂️</p>
+      <div class="promo-banner">¡Rebajas de neopreno hasta el 40%!</div>
+    </header>
+
+    <header class="top-bar">
+      <div class="top-bar-left">🌊 Surf Shop</div>
+      <div class="top-bar-right">
+        <a href="#">Sign In</a> | <a href="#">Crear cuenta</a> |
+        <select aria-label="Seleccionar idioma">
+          <option value="es">ES</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+      </div>
+    </header>
+
+    <nav class="top-nav">
+      <ul>
+        <li><a href="#">Tablas</a></li>
+        <li><a href="#">Neoprenos</a></li>
+        <li><a href="#">Zapatillas</a></li>
+        <li><a href="#">Gorras</a></li>
+        <li><a href="#">Accesorios</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <section id="filters">
+        <h2>Filtros</h2>
+        <label>
+          Precio máximo:
+          <input type="number" id="max-price" placeholder="€" />
+        </label>
+        <label>
+          Valoración mínima:
+          <select id="min-stars">
+            <option value="0">⭐ 0+</option>
+            <option value="1">⭐ 1+</option>
+            <option value="2">⭐ 2+</option>
+            <option value="3">⭐ 3+</option>
+            <option value="4">⭐ 4+</option>
+            <option value="5">⭐ 5</option>
+          </select>
+        </label>
+        <label>
+          Categoría:
+          <select id="category-filter">
+            <option value="all">Todas</option>
+            <option value="tablas">Tablas</option>
+            <option value="neoprenos">Neoprenos</option>
+            <option value="zapatillas">Zapatillas</option>
+            <option value="gorras">Gorras</option>
+            <option value="accesorios">Accesorios</option>
+          </select>
+        </label>
+        <button id="apply-filters">Aplicar filtros</button>
+      </section>
+
+      <template id="product-template">
+        <article class="product-card">
+          <img src="" alt="" />
+          <h3></h3>
+          <p class="price"></p>
+          <p class="stars"></p>
+          <p class="seller"></p>
+          <p class="category"></p>
+        </article>
+      </template>
+
+      <section id="products-container"></section>
+    </main>
+
+    <section class="benefits"></section>
+
+    <footer>
+      <p>© 2025 Surf Shop</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
